@@ -7,14 +7,30 @@
   "targets": {
     ".NETCoreApp,Version=v10.0": {
       "BudgetTracker/1.0.0": {
+        "dependencies": {
+          "BudgetTracker.Domain": "1.0.0"
+        },
         "runtime": {
           "BudgetTracker.dll": {}
+        }
+      },
+      "BudgetTracker.Domain/1.0.0": {
+        "runtime": {
+          "BudgetTracker.Domain.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
         }
       }
     }
   },
   "libraries": {
     "BudgetTracker/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "BudgetTracker.Domain/1.0.0": {
       "type": "project",
       "serviceable": false,
       "sha512": ""

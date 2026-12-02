@@ -1,3 +1,10 @@
 <Solution>
+  <Folder Name="/BudgetTracker/" />
+  <Folder Name="/BudgetTracker/src/">
+    <Project Path="BudgetTracker/src/BudgetTracker.Domain/BudgetTracker.Domain.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/BudgetTracker.Domain.Tests/BudgetTracker.Domain.Tests.csproj" />
+  </Folder>
   <Project Path="BudgetTracker/BudgetTracker.csproj" />
 </Solution>

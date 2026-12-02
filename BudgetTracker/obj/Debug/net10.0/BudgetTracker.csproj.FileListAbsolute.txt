@@ -13,3 +13,7 @@ C:\Users\javan\Downloads\Portfolio-worthy-projects\BudgetTrackerSystem\BudgetTra
 C:\Users\javan\Downloads\Portfolio-worthy-projects\BudgetTrackerSystem\BudgetTracker\obj\Debug\net10.0\BudgetTracker.pdb
 C:\Users\javan\Downloads\Portfolio-worthy-projects\BudgetTrackerSystem\BudgetTracker\obj\Debug\net10.0\BudgetTracker.genruntimeconfig.cache
 C:\Users\javan\Downloads\Portfolio-worthy-projects\BudgetTrackerSystem\BudgetTracker\obj\Debug\net10.0\ref\BudgetTracker.dll
+C:\Users\javan\Downloads\Portfolio-worthy-projects\BudgetTrackerSystem\BudgetTracker\bin\Debug\net10.0\BudgetTracker.Domain.dll
+C:\Users\javan\Downloads\Portfolio-worthy-projects\BudgetTrackerSystem\BudgetTracker\bin\Debug\net10.0\BudgetTracker.Domain.pdb
+C:\Users\javan\Downloads\Portfolio-worthy-projects\BudgetTrackerSystem\BudgetTracker\obj\Debug\net10.0\BudgetTracker.csproj.AssemblyReference.cache
+C:\Users\javan\Downloads\Portfolio-worthy-projects\BudgetTrackerSystem\BudgetTracker\obj\Debug\net10.0\BudgetTr.578BD9FB.Up2Date

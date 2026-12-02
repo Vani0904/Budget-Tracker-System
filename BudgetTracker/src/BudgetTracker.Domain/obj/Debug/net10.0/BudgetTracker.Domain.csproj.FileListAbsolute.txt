@@ -1,0 +1,12 @@
+C:\Users\javan\Downloads\Portfolio-worthy-projects\BudgetTrackerSystem\BudgetTracker\src\BudgetTracker.Domain\bin\Debug\net10.0\BudgetTracker.Domain.deps.json
+C:\Users\javan\Downloads\Portfolio-worthy-projects\BudgetTrackerSystem\BudgetTracker\src\BudgetTracker.Domain\bin\Debug\net10.0\BudgetTracker.Domain.dll
+C:\Users\javan\Downloads\Portfolio-worthy-projects\BudgetTrackerSystem\BudgetTracker\src\BudgetTracker.Domain\bin\Debug\net10.0\BudgetTracker.Domain.pdb
+C:\Users\javan\Downloads\Portfolio-worthy-projects\BudgetTrackerSystem\BudgetTracker\src\BudgetTracker.Domain\obj\Debug\net10.0\BudgetTracker.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\javan\Downloads\Portfolio-worthy-projects\BudgetTrackerSystem\BudgetTracker\src\BudgetTracker.Domain\obj\Debug\net10.0\BudgetTracker.Domain.AssemblyInfoInputs.cache
+C:\Users\javan\Downloads\Portfolio-worthy-projects\BudgetTrackerSystem\BudgetTracker\src\BudgetTracker.Domain\obj\Debug\net10.0\BudgetTracker.Domain.AssemblyInfo.cs
+C:\Users\javan\Downloads\Portfolio-worthy-projects\BudgetTrackerSystem\BudgetTracker\src\BudgetTracker.Domain\obj\Debug\net10.0\BudgetTracker.Domain.csproj.CoreCompileInputs.cache
+C:\Users\javan\Downloads\Portfolio-worthy-projects\BudgetTrackerSystem\BudgetTracker\src\BudgetTracker.Domain\obj\Debug\net10.0\BudgetTracker.Domain.sourcelink.json
+C:\Users\javan\Downloads\Portfolio-worthy-projects\BudgetTrackerSystem\BudgetTracker\src\BudgetTracker.Domain\obj\Debug\net10.0\BudgetTracker.Domain.dll
+C:\Users\javan\Downloads\Portfolio-worthy-projects\BudgetTrackerSystem\BudgetTracker\src\BudgetTracker.Domain\obj\Debug\net10.0\refint\BudgetTracker.Domain.dll
+C:\Users\javan\Downloads\Portfolio-worthy-projects\BudgetTrackerSystem\BudgetTracker\src\BudgetTracker.Domain\obj\Debug\net10.0\BudgetTracker.Domain.pdb
+C:\Users\javan\Downloads\Portfolio-worthy-projects\BudgetTrackerSystem\BudgetTracker\src\BudgetTracker.Domain\obj\Debug\net10.0\ref\BudgetTracker.Domain.dll

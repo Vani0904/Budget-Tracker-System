@@ -7,4 +7,12 @@
     <Nullable>enable</Nullable>
   </PropertyGroup>
 
+  <ItemGroup>
+    <Compile Remove="src/**" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="src\BudgetTracker.Domain\BudgetTracker.Domain.csproj" />
+  </ItemGroup>
+  
 </Project>
