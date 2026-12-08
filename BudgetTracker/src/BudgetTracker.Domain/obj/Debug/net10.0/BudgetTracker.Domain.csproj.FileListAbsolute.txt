@@ -10,3 +10,4 @@ C:\Users\javan\Downloads\Portfolio-worthy-projects\BudgetTrackerSystem\BudgetTra
 C:\Users\javan\Downloads\Portfolio-worthy-projects\BudgetTrackerSystem\BudgetTracker\src\BudgetTracker.Domain\obj\Debug\net10.0\refint\BudgetTracker.Domain.dll
 C:\Users\javan\Downloads\Portfolio-worthy-projects\BudgetTrackerSystem\BudgetTracker\src\BudgetTracker.Domain\obj\Debug\net10.0\BudgetTracker.Domain.pdb
 C:\Users\javan\Downloads\Portfolio-worthy-projects\BudgetTrackerSystem\BudgetTracker\src\BudgetTracker.Domain\obj\Debug\net10.0\ref\BudgetTracker.Domain.dll
+C:\Users\javan\Downloads\Portfolio-worthy-projects\BudgetTrackerSystem\BudgetTracker\src\BudgetTracker.Domain\obj\Debug\net10.0\BudgetTr.B5479003.Up2Date

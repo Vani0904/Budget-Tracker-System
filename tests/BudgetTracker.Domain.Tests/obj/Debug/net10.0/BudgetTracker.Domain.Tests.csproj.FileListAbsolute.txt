@@ -99,3 +99,4 @@ C:\Users\javan\Downloads\Portfolio-worthy-projects\BudgetTrackerSystem\tests\Bud
 C:\Users\javan\Downloads\Portfolio-worthy-projects\BudgetTrackerSystem\tests\BudgetTracker.Domain.Tests\obj\Debug\net10.0\BudgetTracker.Domain.Tests.pdb
 C:\Users\javan\Downloads\Portfolio-worthy-projects\BudgetTrackerSystem\tests\BudgetTracker.Domain.Tests\obj\Debug\net10.0\BudgetTracker.Domain.Tests.genruntimeconfig.cache
 C:\Users\javan\Downloads\Portfolio-worthy-projects\BudgetTrackerSystem\tests\BudgetTracker.Domain.Tests\obj\Debug\net10.0\ref\BudgetTracker.Domain.Tests.dll
+C:\Users\javan\Downloads\Portfolio-worthy-projects\BudgetTrackerSystem\tests\BudgetTracker.Domain.Tests\bin\Debug\net10.0\BudgetTracker.Domain.Tests.runtimeconfig.dev.json

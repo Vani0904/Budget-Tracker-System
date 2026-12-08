@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("BudgetTracker.Domain.Tests")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+4a89df853239c88712640e401351c05d7f25370e")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+f1294fa897f1e77913b7f58f0541df553904ba54")]
 [assembly: System.Reflection.AssemblyProductAttribute("BudgetTracker.Domain.Tests")]
 [assembly: System.Reflection.AssemblyTitleAttribute("BudgetTracker.Domain.Tests")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

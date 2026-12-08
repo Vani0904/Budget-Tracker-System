@@ -37,7 +37,7 @@ public class TransactionTests
         var exception = Assert.Throws<ArgumentException>(() =>
             transaction.UpdateDetails(
                 title: "Changed title",
-                amount: 32.522m,
+                amount: 32.5224m,
                 type: TransactionType.Income,
                 transactionDate: new DateOnly(2026, 12, 1),
                 categoryId: null
