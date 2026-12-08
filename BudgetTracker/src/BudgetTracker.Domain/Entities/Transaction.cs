@@ -48,6 +48,7 @@ public class Transaction
         DateOnly transactionDate,
         int? categoryId)
     {
+
         ValidateDetails(title, amount, type, categoryId);
 
         // Clear a previously loaded category if its ID changes.
